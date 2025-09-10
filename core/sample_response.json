@@ -1,0 +1,27 @@
+{
+  "error": false,
+  "message": "success",
+  "recommended_products": [
+    {
+      "product_id": 11,
+      "products": [
+        419,
+        348
+      ]
+    },
+    {
+      "product_id": 12,
+      "products": [
+        897,
+        348
+      ]
+    },
+    {
+      "product_id": 13,
+      "products": [
+        678,
+        348
+      ]
+    }
+  ]
+}
